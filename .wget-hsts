@@ -1,0 +1,6 @@
+# HSTS 1.0 Known Hosts database for GNU Wget.
+# Edit at your own risk.
+# <hostname>	<port>	<incl. subdomains>	<created>	<max-age>
+pkgs.tailscale.com	0	0	1754381982	31536000
+raw.githubusercontent.com	0	0	1754388604	31536000
+login.tailscale.com	0	1	1754381981	63072000
